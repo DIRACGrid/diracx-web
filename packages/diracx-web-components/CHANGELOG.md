@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.0-a13](https://github.com/DIRACGrid/diracx-web/compare/v0.1.0-a12...v0.1.0-a13) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @atlaskit/pragmatic-drag-and-drop to v4 ([8882e7b](https://github.com/DIRACGrid/diracx-web/commit/8882e7b821adc30299c53974c83fbd324d84b43d))
+* **deps:** update dependency @atlaskit/pragmatic-drag-and-drop to v4 ([4fd7ed9](https://github.com/DIRACGrid/diracx-web/commit/4fd7ed996cfde58f10b992af7f58966449894c9b))
+* **deps:** update dependency @atlaskit/pragmatic-drag-and-drop-hitbox to v3 ([d36a615](https://github.com/DIRACGrid/diracx-web/commit/d36a61519aeeba023fa925442097e77aa2efbc3a))
+* **deps:** update dependency @atlaskit/pragmatic-drag-and-drop-hitbox to v3 ([5d1799a](https://github.com/DIRACGrid/diracx-web/commit/5d1799a00a8e289bd94d1c1993a58c054f19c170))
+* **deps:** update dependency @atlaskit/pragmatic-drag-and-drop-react-drop-indicator to v4 ([b3b1464](https://github.com/DIRACGrid/diracx-web/commit/b3b1464293da1d6e7c517158f2608c2b877c7ce6))
+* **deps:** update dependency @atlaskit/pragmatic-drag-and-drop-react-drop-indicator to v4 ([1b07681](https://github.com/DIRACGrid/diracx-web/commit/1b076814554f5591e8d96dd91d13053ba34dea84))
+* **deps:** update node.js to v26 ([4ff0bad](https://github.com/DIRACGrid/diracx-web/commit/4ff0bad1627cd8edfaadc578206c030e40479036))
+* **deps:** update node.js to v26 ([fc574f4](https://github.com/DIRACGrid/diracx-web/commit/fc574f4983ed22a45e1fdf34411a92cf6b64baed))
+
 ## [0.1.0-a12](https://github.com/DIRACGrid/diracx-web/compare/v0.1.0-a11...v0.1.0-a12) (2026-11-24)
 
 

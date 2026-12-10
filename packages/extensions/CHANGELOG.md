@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.1.0-a13](https://github.com/DIRACGrid/diracx-web/compare/v0.1.0-a12...v0.1.0-a13) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update dependency postcss to v8.5.23 [security] ([0e9bdc5](https://github.com/DIRACGrid/diracx-web/commit/0e9bdc53ff05b5becd3725794eb523d014e308ac))
+* **deps:** update dependency postcss to v8.5.23 [security] ([d71ece2](https://github.com/DIRACGrid/diracx-web/commit/d71ece2b583ae2709f70951220fb3d36d027ca13))
+* **deps:** update node.js to v26 ([4ff0bad](https://github.com/DIRACGrid/diracx-web/commit/4ff0bad1627cd8edfaadc578206c030e40479036))
+* **deps:** update node.js to v26 ([fc574f4](https://github.com/DIRACGrid/diracx-web/commit/fc574f4983ed22a45e1fdf34411a92cf6b64baed))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @dirac-grid/diracx-web-components bumped from 0.1.0-a12 to 0.1.0-a13
+
 ## [0.1.0-a12](https://github.com/DIRACGrid/diracx-web/compare/v0.1.0-a11...v0.1.0-a12) (2026-11-24)
 
 
